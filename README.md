@@ -41,10 +41,12 @@ The goal: make public data legible and actionable for communities, advocates, an
 | 🗳️ **BallotGap PHL** | Where do I vote, can I get in, and how do I get there? Plain-language polling place accessibility, plus ward-level data for administrators and advocates. | [Launch →](https://meyeringn.github.io/ballotgap-phl/) |
 | 🚪 **Open Door Index** | Can every Philadelphian get in the room? A sourced scorecard of meeting access at City Council and ten city boards. | [Launch →](https://meyeringn.github.io/open-door-index/) |
 | 📜 **PlainSpeak** | What does this policy actually say? Reading-level scoring, jargon flags, and a plain-language draft. | [Launch →](https://meyeringn.github.io/plainspeak-policy-explainer/) |
+| 🏛️ **SimPhilly 2000** | What would I fund if I were mayor? A retro city-sim of four budget years, where heat waves, floods and transit squeezes test your choices. | [Launch →](https://meyeringn.github.io/sim-philly-2000/) |
 
 ### For hosts, diplomats, and students
 | Tool | The question it answers | Launch |
 | --- | --- | --- |
+| 🧭 **Chapter Compass** | How does a UNA-USA chapter plan a year of accessible events? A planning toolkit in all six official UN languages. | [Launch →](https://meyeringn.github.io/chapter-compass/) |
 | 🗺️ **Gateway Atlas** | What ties Philadelphia to its eleven sister cities, and how do we welcome every delegate? A watercolor atlas with briefings and an access plan. | [Launch →](https://meyeringn.github.io/gateway-atlas/) |
 
 ### For renters and neighbors
@@ -53,6 +55,9 @@ The goal: make public data legible and actionable for communities, advocates, an
 | 🌊 **FloodRisk Philly** | Is my address in a flood zone, and what should a renter do about it? Includes a Spanish toggle. | [Launch →](https://meyeringn.github.io/floodrisk-philly/) |
 | 🧊 **ClimateRefuge Philly** | Where can I cool down, breathe cleaner air, or charge medical equipment in a climate emergency? | [Launch →](https://meyeringn.github.io/climate-refuge-philly/) |
 | 🌳 **CanopyWatch** | Which neighborhoods are missing shade, and who pays for it in heat? | [Launch →](https://meyeringn.github.io/canopy-watch/) |
+| 🏠 **Philly Climate Story** | What's my block's climate story, and how do I tell City Council? Heat, flood and Census data turned into a rowhouse and a cited letter. | [Launch →](https://meyeringn.github.io/philly-climate-story/) |
+| 🧰 **Climate Civic Advisor** | Who do I call about heat, flooding, air, trees or power on my block? Hand-checked Philadelphia numbers and programs, in English and Spanish. | [Launch →](https://meyeringn.github.io/climate-civic-advisor/) |
+| 🔌 **VitalGrid** | When the grid fails, who loses life support? Maps Medicare beneficiaries who rely on powered medical equipment, ZIP by ZIP. | [Launch →](https://meyeringn.github.io/vitalgrid/) |
 
 ### For riders and transit advocates
 | Tool | The question it answers | Launch |
@@ -93,8 +98,8 @@ Think of it as a credit score for mechanical equipment. One number per unit. One
 
 - 🎯 **Primary users:** Disabled transit riders (and everyone else who can’t use stairs)
 - 🗺️ **Scope:** Designed to scale from MTA NYC to any transit system on earth
-- 📊 **Stack:** XGBoost · MTA Open Data · SHAP Explainability · Precision-Recall Optimization
-- 🧪 **Status:** Full prototype pipeline built on synthetic data; seeking a transit agency partner to retrain on real maintenance records
+- 📊 **Stack:** XGBoost · SEPTA elevator outage API · MTA Open Data · SHAP Explainability · Precision-Recall Optimization
+- 🧪 **Status:** Prototype pipeline built on synthetic data. Since November 30, 2026, it logs **real SEPTA elevator outages** every 30 minutes, building the history it needs to retrain on real data. Seeking a transit agency partner for maintenance records.
 
 -----
 

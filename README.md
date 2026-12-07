@@ -1,5 +1,3 @@
-<img src="assets/headshot.jpg" alt="Nico Meyering, with shoulder-length dark blonde hair and wire-rimmed glasses, smiles slightly in a black button-up shirt against a warm wood-paneled wall." width="180" align="right">
-
 # Nico Meyering
 
 ### Civic Tech Builder · Policy Translator · Climate and Sustainability Technologist · Philadelphia, PA

@@ -1,6 +1,8 @@
+<img src="assets/headshot.jpg" alt="Nico Meyering, with shoulder-length dark blonde hair and wire-rimmed glasses, smiles slightly in a black button-up shirt against a warm wood-paneled wall." width="180" align="right">
+
 # Nico Meyering
 
-### Civic Tech Builder · Climate and Sustainability Technologist · Philadelphia, PA
+### Civic Tech Builder · Policy Translator · Climate and Sustainability Technologist · Philadelphia, PA
 
 > *“The needs of the many” is a starting point. I build for the ones the system forgot to count.*
 
@@ -21,6 +23,8 @@ My work lives in two tracks:
 - **Vibe Coding for Climate Justice:** No-cost, low barrier climate tools built with Claude assistance and open-source data, so communities don't need a development budget to get answers
 
 I completed the **Equitech Futures Civic Tech Institute (CTI) 2026** cohort. Think of me as an engineer who reads the mission statement first and the tech specs second.
+
+**At a glance:** 13 live tools · 2 machine learning models · every tool free, open source, and checked for accessibility every week · built by a Disabled transit rider who also chairs the Philadelphia Mayor's Commission on People with Disabilities.
 
 -----
 
@@ -79,7 +83,7 @@ Every live tool is checked against WCAG 2.1 AA every week, and each one has a pu
 
 Assigns every US ZIP code a probability score for elevated heat illness during an approaching extreme heat event — so cities deploy cooling resources **before** hospitalizations pile up, not after.
 
-The official US heat death count for 2023: **2,415**. The estimated real count: **~11,000**. That gap is a policy failure and a data problem. SustAInable is a proposal to close it.
+Death certificates of more than **2,300** people who died in the US in summer 2023 mention excessive heat, a 45-year record ([AP via PBS NewsHour](https://www.pbs.org/newshour/nation/2023-set-a-record-for-u-s-heat-deaths-why-2024-could-be-even-deadlier)). A two-year NPR and Boston University investigation estimates about **9,000** US deaths a year from 2018 to 2025 were affected by heat, about five times the official average ([NPR, August 2026](https://www.npr.org/2026/08/31/nx-s1-5724225/heat-wave-death-toll-tracker)). That gap is a policy failure and a data problem. SustAInable is a proposal to close it.
 
 - 🎯 **Primary users:** Municipal emergency managers, public health departments, community-based organizations
 - 🗺️ **Scope:** National coverage at ZIP code level; deployable 48–72 hours before event peak
@@ -109,6 +113,25 @@ Think of it as a credit score for mechanical equipment. One number per unit. One
 - **Accessible Voting Workshop** (October 6, 2026), built around BallotGap PHL
 - **League of Women Voters of PA** voter engagement event speaker (October 19, 2026)
 - **Equitech Futures Civic Tech Institute** 2026 cohort, completed with two machine learning capstones
+- **Gateway Atlas** built for hosting international delegations with the World Affairs Council of Philadelphia
+- **Open Door Index** scores City Council and ten city boards on nine meeting-access practices, with every finding sourced and dated
+
+### Speaking and press
+
+- **UNA-USA Leadership Summit**, Houston (November 2026): speaker
+- **Vision Zero PHL Conference** (2026): co-presenter on AI bus cameras
+- **Energy Central** (November 2026): interviewed on utility protections for Disabled customers who rely on powered medical equipment
+
+-----
+
+## 📸 In the Room
+
+<p>
+  <img src="assets/tabling-una-gp.jpg" alt="Nico, in a green cardigan and a light blue United Nations T-shirt, stands at a United Nations Association of Greater Philadelphia table draped with a UN flag and covered in flyers and buttons." width="300">
+  <img src="assets/free-library.jpg" alt="Nico, in an orange and green plaid shirt, holds up the book The Greater Philadelphia Region inside a Free Library of Philadelphia branch, in front of a bilingual board that reads Share your dreams for Philadelphia, Comparta sus sueños para Filadelfia." width="300">
+</p>
+
+*Tabling for the United Nations Association of Greater Philadelphia, and at the Free Library, where a lot of my civic life starts.*
 
 -----
 
@@ -124,6 +147,9 @@ I don’t just build tools about civic systems. I work inside them.
 |Steering Committee |Transit Forward Philadelphia |
 |Board President |Disability Pride Pennsylvania |
 |Trustee |Awesome Foundation — Disability Chapter |
+|Board Member |Keystone Progress Education Fund |
+|Board Member |The Spruce Foundation |
+|Board Member |United Nations Association of Greater Philadelphia |
 
  I’m trying to make Philadelphia work better — for Disabled residents, transit riders, and communities that government data has historically undercounted.
 

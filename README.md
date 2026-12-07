@@ -24,7 +24,7 @@ My work lives in two tracks:
 
 I completed the **Equitech Futures Civic Tech Institute (CTI) 2026** cohort. Think of me as an engineer who reads the mission statement first and the tech specs second.
 
-**At a glance:** 13 live tools · 2 machine learning models · every tool free, open source, and checked for accessibility every week · built by a Disabled transit rider who also chairs the Philadelphia Mayor's Commission on People with Disabilities.
+**At a glance:** 14 live tools · 2 machine learning models · every tool free, open source, and checked for accessibility every week · built by a Disabled transit rider who also chairs the Philadelphia Mayor's Commission on People with Disabilities.
 
 -----
 
@@ -46,6 +46,7 @@ The goal: make public data legible and actionable for communities, advocates, an
 | 🚪 **Open Door Index** | Can every Philadelphian get in the room? A sourced scorecard of meeting access at City Council and ten city boards. | [Launch →](https://meyeringn.github.io/open-door-index/) |
 | 📜 **PlainSpeak** | What does this policy actually say? Reading-level scoring, jargon flags, and a plain-language draft. | [Launch →](https://meyeringn.github.io/plainspeak-policy-explainer/) |
 | 🏛️ **SimPhilly 2000** | What would I fund if I were mayor? A retro city-sim of four budget years, where heat waves, floods and transit squeezes test your choices. | [Launch →](https://meyeringn.github.io/sim-philly-2000/) |
+| 🏟️ **Philly 2050 Scoreboard** | Is Philadelphia keeping its climate promises? Every goal in the City's own plans, sourced and dated, with a pace check and a discussion guide for each. | [Launch →](https://meyeringn.github.io/philly-2050-scoreboard/) |
 
 ### For hosts, diplomats, and students
 | Tool | The question it answers | Launch |

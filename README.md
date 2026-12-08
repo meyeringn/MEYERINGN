@@ -26,6 +26,28 @@ I completed the **Equitech Futures Civic Tech Institute (CTI) 2026** cohort. Thi
 
 **At a glance:** 16 live tools · 2 machine learning models · every tool free, open source, and checked for accessibility every week · built by a Disabled transit rider who also chairs the Philadelphia Mayor's Commission on People with Disabilities.
 
+## ⭐ Start here
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://meyeringn.github.io/ballot-route-PA/"><img src="https://raw.githubusercontent.com/meyeringn/ballot-route-PA/main/og-image.png" alt="Ballot Route PA share card: a gold transit line with five stops under the headline Every voter deserves a route to the ballot that works."></a>
+<br><b><a href="https://meyeringn.github.io/ballot-route-PA/">Ballot Route PA</a></b><br>
+A personal route to the ballot for Disabled voters in all 67 Pennsylvania counties: every deadline and form, sourced to pa.gov, with a calendar download.
+</td>
+<td width="33%" valign="top">
+<a href="https://meyeringn.github.io/climate-refuge-philly/"><img src="https://raw.githubusercontent.com/meyeringn/climate-refuge-philly/main/og-image.png" alt="ClimateRefuge Philly share card, reading: Where can I go to cool down, breathe cleaner air, or charge medical equipment?"></a>
+<br><b><a href="https://meyeringn.github.io/climate-refuge-philly/">ClimateRefuge Philly</a></b><br>
+Where to cool down, breathe cleaner air or charge medical equipment, from City open data, with what's confirmed kept separate from what's only reported.
+</td>
+<td width="33%" valign="top">
+<a href="https://meyeringn.github.io/open-door-index/"><img src="https://raw.githubusercontent.com/meyeringn/open-door-index/main/og-image.png" alt="Open Door Index share card: eleven rowhouse doors, one per public body, each open as wide as its count of nine access practices met."></a>
+<br><b><a href="https://meyeringn.github.io/open-door-index/">Open Door Index</a></b><br>
+Can every Philadelphian get in the room? City Council and ten city boards, scored on nine meeting-access practices, with every finding sourced and dated.
+</td>
+</tr>
+</table>
+
 -----
 
 ### Climate + Equity Focus
@@ -38,6 +60,9 @@ I approach climate tech the same way I approach civic tech: equity isn't a filte
 No-cost, no-framework, no-barrier tools, built with AI assistance and open-source data. Every tool runs in the browser. No installs. No API keys. No budget required.
 
 The goal: make public data legible and actionable for communities, advocates, and organizers who shouldn’t need a dev team to answer basic questions about their own neighborhoods. Each tool is built around one question a Philadelphian actually asks.
+
+<details>
+<summary><b>See all 16 live tools</b>, grouped by who they're for</summary>
 
 ### For voters
 | Tool | The question it answers | Launch |
@@ -71,6 +96,8 @@ The goal: make public data legible and actionable for communities, advocates, an
 | --- | --- | --- |
 | 🚌 **Transit Carbon Calculator** | How much carbon does my ride save? Covers 11 Pennsylvania transit agencies, built with Transit 4 All PA. | [Launch →](https://meyeringn.github.io/transit-carbon-calculator/) |
 
+</details>
+
 [![Accessibility check](https://github.com/meyeringn/meyeringn.github.io/actions/workflows/accessibility-check.yml/badge.svg)](https://github.com/meyeringn/meyeringn.github.io/actions/workflows/accessibility-check.yml)
 
 Every live tool is checked against WCAG 2.1 AA every week, and each one has a public accessibility statement listing known issues. [See the latest results →](https://github.com/meyeringn/meyeringn.github.io/actions/workflows/accessibility-check.yml)
@@ -88,10 +115,15 @@ Assigns every US ZIP code a probability score for elevated heat illness during a
 
 Death certificates of more than **2,300** people who died in the US in summer 2023 mention excessive heat, a 45-year record ([AP via PBS NewsHour](https://www.pbs.org/newshour/nation/2023-set-a-record-for-u-s-heat-deaths-why-2024-could-be-even-deadlier)). A two-year NPR and Boston University investigation estimates about **9,000** US deaths a year from 2018 to 2025 were affected by heat, about five times the official average ([NPR, August 2026](https://www.npr.org/2026/08/31/nx-s1-5724225/heat-wave-death-toll-tracker)). That gap is a policy failure and a data problem. SustAInable is a proposal to close it.
 
+<details>
+<summary>Users, scope, stack and status</summary>
+
 - 🎯 **Primary users:** Municipal emergency managers, public health departments, community-based organizations
 - 🗺️ **Scope:** National coverage at ZIP code level; deployable 48–72 hours before event peak
 - 📊 **Stack:** XGBoost · CDC PLACES · NOAA HeatRisk · ACS 5-Year Estimates · SMOTE
 - 🧪 **Status:** Design memo complete, exploratory analysis underway; seeking public health and emergency management pilot partners
+
+</details>
 
 -----
 
@@ -103,10 +135,15 @@ Predicts which transit elevators, escalators, and platform lifts are likely to f
 
 Think of it as a credit score for mechanical equipment. One number per unit. One ranked list for maintenance teams. Zero riders stranded without warning.
 
+<details>
+<summary>Users, scope, stack and status</summary>
+
 - 🎯 **Primary users:** Disabled transit riders (and everyone else who can’t use stairs)
 - 🗺️ **Scope:** Designed to scale from MTA NYC to any transit system on earth
 - 📊 **Stack:** XGBoost · SEPTA elevator outage API · MTA Open Data · SHAP Explainability · Precision-Recall Optimization
 - 🧪 **Status:** Prototype pipeline built on synthetic data. Since November 30, 2026, it logs **real SEPTA elevator outages** every 30 minutes, building the history it needs to retrain on real data. Seeking a transit agency partner for maintenance records.
+
+</details>
 
 -----
 
@@ -160,6 +197,9 @@ I don’t just build tools about civic systems. I work inside them.
 
 ## 🛠️ What I Work With
 
+<details>
+<summary>Tools, data sources and domains</summary>
+
 ```
 Machine Learning XGBoost · Supervised Classification · SHAP Explainability
 SMOTE · Imbalanced Class Handling · Precision-Recall Optimization
@@ -173,6 +213,8 @@ Open-source data · Zero-dependency deployment
 Domains Transit Equity · Disability Justice · Climate Equity
 Public Health · Civic Technology · AI Governance
 ```
+
+</details>
 
 -----
 

@@ -24,7 +24,29 @@ My work lives in two tracks:
 
 I completed the **Equitech Futures Civic Tech Institute (CTI) 2026** cohort. Think of me as an engineer who reads the mission statement first and the tech specs second.
 
-**At a glance:** 14 live tools · 2 machine learning models · every tool free, open source, and checked for accessibility every week · built by a Disabled transit rider who also chairs the Philadelphia Mayor's Commission on People with Disabilities.
+**At a glance:** 16 live tools · 2 machine learning models · every tool free, open source, and checked for accessibility every week · built by a Disabled transit rider who also chairs the Philadelphia Mayor's Commission on People with Disabilities.
+
+## ⭐ Start here
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://meyeringn.github.io/ballot-route-PA/"><img src="https://raw.githubusercontent.com/meyeringn/ballot-route-PA/main/og-image.png" alt="Ballot Route PA share card: a gold transit line with five stops under the headline Every voter deserves a route to the ballot that works."></a>
+<br><b><a href="https://meyeringn.github.io/ballot-route-PA/">Ballot Route PA</a></b><br>
+A personal route to the ballot for Disabled voters in all 67 Pennsylvania counties: every deadline and form, sourced to pa.gov, with a calendar download.
+</td>
+<td width="33%" valign="top">
+<a href="https://meyeringn.github.io/climate-refuge-philly/"><img src="https://raw.githubusercontent.com/meyeringn/climate-refuge-philly/main/og-image.png" alt="ClimateRefuge Philly share card, reading: Where can I go to cool down, breathe cleaner air, or charge medical equipment?"></a>
+<br><b><a href="https://meyeringn.github.io/climate-refuge-philly/">ClimateRefuge Philly</a></b><br>
+Where to cool down, breathe cleaner air or charge medical equipment, from City open data, with what's confirmed kept separate from what's only reported.
+</td>
+<td width="33%" valign="top">
+<a href="https://meyeringn.github.io/open-door-index/"><img src="https://raw.githubusercontent.com/meyeringn/open-door-index/main/og-image.png" alt="Open Door Index share card: eleven rowhouse doors, one per public body, each open as wide as its count of nine access practices met."></a>
+<br><b><a href="https://meyeringn.github.io/open-door-index/">Open Door Index</a></b><br>
+Can every Philadelphian get in the room? City Council and ten city boards, scored on nine meeting-access practices, with every finding sourced and dated.
+</td>
+</tr>
+</table>
 
 -----
 
@@ -39,10 +61,14 @@ No-cost, no-framework, no-barrier tools, built with AI assistance and open-sourc
 
 The goal: make public data legible and actionable for communities, advocates, and organizers who shouldn’t need a dev team to answer basic questions about their own neighborhoods. Each tool is built around one question a Philadelphian actually asks.
 
+<details>
+<summary><b>See all 16 live tools</b>, grouped by who they're for</summary>
+
 ### For voters
 | Tool | The question it answers | Launch |
 | --- | --- | --- |
 | 🗳️ **BallotGap PHL** | Where do I vote, can I get in, and how do I get there? Plain-language polling place accessibility, plus ward-level data for administrators and advocates. | [Launch →](https://meyeringn.github.io/ballotgap-phl/) |
+| 🚏 **Ballot Route PA** | What's my plan to vote, step by step? Six plain questions build a personal route to the ballot for any of Pennsylvania's 67 counties, with every deadline sourced to pa.gov, a calendar download, and Door Check, an Election Day polling-place access report. | [Launch →](https://meyeringn.github.io/ballot-route-PA/) |
 | 🚪 **Open Door Index** | Can every Philadelphian get in the room? A sourced scorecard of meeting access at City Council and ten city boards. | [Launch →](https://meyeringn.github.io/open-door-index/) |
 | 📜 **PlainSpeak** | What does this policy actually say? Reading-level scoring, jargon flags, and a plain-language draft. | [Launch →](https://meyeringn.github.io/plainspeak-policy-explainer/) |
 | 🏛️ **SimPhilly 2000** | What would I fund if I were mayor? A retro city-sim of four budget years, where heat waves, floods and transit squeezes test your choices. | [Launch →](https://meyeringn.github.io/sim-philly-2000/) |
@@ -61,6 +87,7 @@ The goal: make public data legible and actionable for communities, advocates, an
 | 🧊 **ClimateRefuge Philly** | Where can I cool down, breathe cleaner air, or charge medical equipment in a climate emergency? | [Launch →](https://meyeringn.github.io/climate-refuge-philly/) |
 | 🌳 **CanopyWatch** | Which neighborhoods are missing shade, and who pays for it in heat? | [Launch →](https://meyeringn.github.io/canopy-watch/) |
 | 🏠 **Philly Climate Story** | What's my block's climate story, and how do I tell City Council? Heat, flood and Census data turned into a rowhouse and a cited letter. | [Launch →](https://meyeringn.github.io/philly-climate-story/) |
+| 📊 **Climate Burden Index** | Which census tracts carry the most climate burden? One open, reproducible score for all 388 Philadelphia tracts with residents, ranked against more than 82,000 U.S. tracts, from CDC/ATSDR EJI 2024 and SVI 2022. | [Launch →](https://meyeringn.github.io/climate-burden-index/) |
 | 🧰 **Climate Civic Advisor** | Who do I call about heat, flooding, air, trees or power on my block? Hand-checked Philadelphia numbers and programs, in English and Spanish. | [Launch →](https://meyeringn.github.io/climate-civic-advisor/) |
 | 🔌 **VitalGrid** | When the grid fails, who loses life support? Maps Medicare beneficiaries who rely on powered medical equipment, ZIP by ZIP. | [Launch →](https://meyeringn.github.io/vitalgrid/) |
 
@@ -68,6 +95,8 @@ The goal: make public data legible and actionable for communities, advocates, an
 | Tool | The question it answers | Launch |
 | --- | --- | --- |
 | 🚌 **Transit Carbon Calculator** | How much carbon does my ride save? Covers 11 Pennsylvania transit agencies, built with Transit 4 All PA. | [Launch →](https://meyeringn.github.io/transit-carbon-calculator/) |
+
+</details>
 
 [![Accessibility check](https://github.com/meyeringn/meyeringn.github.io/actions/workflows/accessibility-check.yml/badge.svg)](https://github.com/meyeringn/meyeringn.github.io/actions/workflows/accessibility-check.yml)
 
@@ -86,10 +115,15 @@ Assigns every US ZIP code a probability score for elevated heat illness during a
 
 Death certificates of more than **2,300** people who died in the US in summer 2023 mention excessive heat, a 45-year record ([AP via PBS NewsHour](https://www.pbs.org/newshour/nation/2023-set-a-record-for-u-s-heat-deaths-why-2024-could-be-even-deadlier)). A two-year NPR and Boston University investigation estimates about **9,000** US deaths a year from 2018 to 2025 were affected by heat, about five times the official average ([NPR, August 2026](https://www.npr.org/2026/08/31/nx-s1-5724225/heat-wave-death-toll-tracker)). That gap is a policy failure and a data problem. SustAInable is a proposal to close it.
 
+<details>
+<summary>Users, scope, stack and status</summary>
+
 - 🎯 **Primary users:** Municipal emergency managers, public health departments, community-based organizations
 - 🗺️ **Scope:** National coverage at ZIP code level; deployable 48–72 hours before event peak
 - 📊 **Stack:** XGBoost · CDC PLACES · NOAA HeatRisk · ACS 5-Year Estimates · SMOTE
 - 🧪 **Status:** Design memo complete, exploratory analysis underway; seeking public health and emergency management pilot partners
+
+</details>
 
 -----
 
@@ -101,10 +135,15 @@ Predicts which transit elevators, escalators, and platform lifts are likely to f
 
 Think of it as a credit score for mechanical equipment. One number per unit. One ranked list for maintenance teams. Zero riders stranded without warning.
 
+<details>
+<summary>Users, scope, stack and status</summary>
+
 - 🎯 **Primary users:** Disabled transit riders (and everyone else who can’t use stairs)
 - 🗺️ **Scope:** Designed to scale from MTA NYC to any transit system on earth
 - 📊 **Stack:** XGBoost · SEPTA elevator outage API · MTA Open Data · SHAP Explainability · Precision-Recall Optimization
 - 🧪 **Status:** Prototype pipeline built on synthetic data. Since November 30, 2026, it logs **real SEPTA elevator outages** every 30 minutes, building the history it needs to retrain on real data. Seeking a transit agency partner for maintenance records.
+
+</details>
 
 -----
 
@@ -158,6 +197,9 @@ I don’t just build tools about civic systems. I work inside them.
 
 ## 🛠️ What I Work With
 
+<details>
+<summary>Tools, data sources and domains</summary>
+
 ```
 Machine Learning XGBoost · Supervised Classification · SHAP Explainability
 SMOTE · Imbalanced Class Handling · Precision-Recall Optimization
@@ -171,6 +213,8 @@ Open-source data · Zero-dependency deployment
 Domains Transit Equity · Disability Justice · Climate Equity
 Public Health · Civic Technology · AI Governance
 ```
+
+</details>
 
 -----
 

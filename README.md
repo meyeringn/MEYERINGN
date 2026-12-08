@@ -24,7 +24,7 @@ My work lives in two tracks:
 
 I completed the **Equitech Futures Civic Tech Institute (CTI) 2026** cohort. Think of me as an engineer who reads the mission statement first and the tech specs second.
 
-**At a glance:** 14 live tools · 2 machine learning models · every tool free, open source, and checked for accessibility every week · built by a Disabled transit rider who also chairs the Philadelphia Mayor's Commission on People with Disabilities.
+**At a glance:** 16 live tools · 2 machine learning models · every tool free, open source, and checked for accessibility every week · built by a Disabled transit rider who also chairs the Philadelphia Mayor's Commission on People with Disabilities.
 
 -----
 
@@ -43,6 +43,7 @@ The goal: make public data legible and actionable for communities, advocates, an
 | Tool | The question it answers | Launch |
 | --- | --- | --- |
 | 🗳️ **BallotGap PHL** | Where do I vote, can I get in, and how do I get there? Plain-language polling place accessibility, plus ward-level data for administrators and advocates. | [Launch →](https://meyeringn.github.io/ballotgap-phl/) |
+| 🚏 **Ballot Route PA** | What's my plan to vote, step by step? Six plain questions build a personal route to the ballot for any of Pennsylvania's 67 counties, with every deadline sourced to pa.gov, a calendar download, and Door Check, an Election Day polling-place access report. | [Launch →](https://meyeringn.github.io/ballot-route-PA/) |
 | 🚪 **Open Door Index** | Can every Philadelphian get in the room? A sourced scorecard of meeting access at City Council and ten city boards. | [Launch →](https://meyeringn.github.io/open-door-index/) |
 | 📜 **PlainSpeak** | What does this policy actually say? Reading-level scoring, jargon flags, and a plain-language draft. | [Launch →](https://meyeringn.github.io/plainspeak-policy-explainer/) |
 | 🏛️ **SimPhilly 2000** | What would I fund if I were mayor? A retro city-sim of four budget years, where heat waves, floods and transit squeezes test your choices. | [Launch →](https://meyeringn.github.io/sim-philly-2000/) |
@@ -61,6 +62,7 @@ The goal: make public data legible and actionable for communities, advocates, an
 | 🧊 **ClimateRefuge Philly** | Where can I cool down, breathe cleaner air, or charge medical equipment in a climate emergency? | [Launch →](https://meyeringn.github.io/climate-refuge-philly/) |
 | 🌳 **CanopyWatch** | Which neighborhoods are missing shade, and who pays for it in heat? | [Launch →](https://meyeringn.github.io/canopy-watch/) |
 | 🏠 **Philly Climate Story** | What's my block's climate story, and how do I tell City Council? Heat, flood and Census data turned into a rowhouse and a cited letter. | [Launch →](https://meyeringn.github.io/philly-climate-story/) |
+| 📊 **Climate Burden Index** | Which census tracts carry the most climate burden? One open, reproducible score for all 388 Philadelphia tracts with residents, ranked against more than 82,000 U.S. tracts, from CDC/ATSDR EJI 2024 and SVI 2022. | [Launch →](https://meyeringn.github.io/climate-burden-index/) |
 | 🧰 **Climate Civic Advisor** | Who do I call about heat, flooding, air, trees or power on my block? Hand-checked Philadelphia numbers and programs, in English and Spanish. | [Launch →](https://meyeringn.github.io/climate-civic-advisor/) |
 | 🔌 **VitalGrid** | When the grid fails, who loses life support? Maps Medicare beneficiaries who rely on powered medical equipment, ZIP by ZIP. | [Launch →](https://meyeringn.github.io/vitalgrid/) |
 

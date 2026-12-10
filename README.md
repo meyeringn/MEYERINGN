@@ -88,6 +88,7 @@ The goal: make public data legible and actionable for communities, advocates, an
 | 🌳 **CanopyWatch** | Which neighborhoods are missing shade, and who pays for it in heat? | [Launch →](https://meyeringn.github.io/canopy-watch/) |
 | 🏠 **Philly Climate Story** | What's my block's climate story, and how do I tell City Council? Heat, flood and Census data turned into a rowhouse and a cited letter. | [Launch →](https://meyeringn.github.io/philly-climate-story/) |
 | 📊 **Climate Burden Index** | Which census tracts carry the most climate burden? One open, reproducible score for all 388 Philadelphia tracts with residents, ranked against more than 82,000 U.S. tracts, from CDC/ATSDR EJI 2024 and SVI 2022. | [Launch →](https://meyeringn.github.io/climate-burden-index/) |
+| 🔍 **What a General Climate Index Misses** | Which tracts drop out of sight when a climate index doesn't count disability? Compares the DCVI with the Climate Burden Index, tract by tract, recalculated from both published datasets. | [Launch →](https://meyeringn.github.io/dcvi/) |
 | 🧰 **Climate Civic Advisor** | Who do I call about heat, flooding, air, trees or power on my block? Hand-checked Philadelphia numbers and programs, in English and Spanish. | [Launch →](https://meyeringn.github.io/climate-civic-advisor/) |
 | 🔌 **VitalGrid** | When the grid fails, who loses life support? Maps Medicare beneficiaries who rely on powered medical equipment, ZIP by ZIP. | [Launch →](https://meyeringn.github.io/vitalgrid/) |
 
@@ -162,7 +163,7 @@ Most climate adaptation frameworks don't break vulnerability down by disability.
 - 🎯 **Primary users:** Planners, policymakers, and climate equity advocates
 - 🗺️ **Scope:** All 388 Philadelphia census tracts with residents; the method is built to replicate in other cities
 - 📊 **Stack:** Python · American Community Survey · FEMA National Risk Index · CDC/ATSDR SVI 2022 and EJI 2024
-- 🧪 **Status:** Philadelphia scores published (v0.2): 12 tracts score Critical ([findings](https://github.com/meyeringn/dcvi/blob/main/docs/findings_philadelphia.md)). A policy brief is in draft.
+- 🧪 **Status:** Philadelphia scores published (v0.2): 12 tracts score Critical ([findings](https://github.com/meyeringn/dcvi/blob/main/docs/findings_philadelphia.md)). See it next to a general climate index in [What a General Climate Index Misses](https://meyeringn.github.io/dcvi/). A policy brief is in draft.
 
 </details>
 

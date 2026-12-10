@@ -147,6 +147,26 @@ Think of it as a credit score for mechanical equipment. One number per unit. One
 
 -----
 
+## 📊 Research for Policy
+
+### [Disability Climate Vulnerability Index (DCVI)](https://github.com/meyeringn/dcvi): Where Climate Risk and Disability Compound
+
+> *Python · Open Data · Disability Justice · Climate Adaptation*
+
+Most climate adaptation frameworks don't break vulnerability down by disability. The DCVI treats disability as a first-class variable, scoring every Philadelphia census tract with residents on disability prevalence, climate hazard exposure, and adaptive capacity, so adaptation resources reach the places where risk compounds.
+
+<details>
+<summary>Users, scope, stack and status</summary>
+
+- 🎯 **Primary users:** Planners, policymakers, and climate equity advocates
+- 🗺️ **Scope:** All 388 Philadelphia census tracts with residents; the method is built to replicate in other cities
+- 📊 **Stack:** Python · American Community Survey · FEMA National Risk Index · CDC/ATSDR SVI 2022 and EJI 2024
+- 🧪 **Status:** Philadelphia scores published (v0.2): 12 tracts score Critical ([findings](https://github.com/meyeringn/dcvi/blob/main/docs/findings_philadelphia.md)). A policy brief is in draft.
+
+</details>
+
+-----
+
 ## 📣 Impact So Far
 
 - **Transit Carbon Calculator** expanded to 11 Pennsylvania transit agencies in partnership with Transit 4 All PA

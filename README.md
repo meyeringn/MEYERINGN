@@ -95,12 +95,13 @@ The goal: make public data legible and actionable for communities, advocates, an
 | Tool | The question it answers | Launch |
 | --- | --- | --- |
 | 🚌 **Transit Carbon Calculator** | How much carbon does my ride save? Covers 11 Pennsylvania transit agencies, built with Transit 4 All PA. | [Launch →](https://meyeringn.github.io/transit-carbon-calculator/) |
+| 🛗 **Elevator Watch** | Which SEPTA elevators are out right now, and which keep breaking? SEPTA's feed keeps no history; this keeps it, by line, station and repeat failure. | [Launch →](https://meyeringn.github.io/uplift-transit/elevator-watch/) |
 
 </details>
 
 [![Accessibility check](https://github.com/meyeringn/meyeringn.github.io/actions/workflows/accessibility-check.yml/badge.svg)](https://github.com/meyeringn/meyeringn.github.io/actions/workflows/accessibility-check.yml)
 
-Every live tool is checked against WCAG 2.1 AA every week, and each one has a public accessibility statement listing known issues. [See the latest results →](https://github.com/meyeringn/meyeringn.github.io/actions/workflows/accessibility-check.yml)
+Every live tool is checked against WCAG 2.2 AA on every change before it goes live, the live sites are re-checked every week, and each one has a public accessibility statement listing known issues. [See the latest results →](https://github.com/meyeringn/meyeringn.github.io/actions/workflows/accessibility-check.yml)
 
 -----
 
@@ -141,7 +142,7 @@ Think of it as a credit score for mechanical equipment. One number per unit. One
 - 🎯 **Primary users:** Disabled transit riders (and everyone else who can’t use stairs)
 - 🗺️ **Scope:** Designed to scale from MTA NYC to any transit system on earth
 - 📊 **Stack:** XGBoost · SEPTA elevator outage API · MTA Open Data · SHAP Explainability · Precision-Recall Optimization
-- 🧪 **Status:** Prototype pipeline built on synthetic data. Since November 30, 2026, it logs **real SEPTA elevator outages** every 30 minutes, building the history it needs to retrain on real data. Seeking a transit agency partner for maintenance records.
+- 🧪 **Status:** Prototype pipeline built on synthetic data. Since November 30, 2026, it logs **real SEPTA elevator outages**, about twice a day in practice ([why](https://github.com/meyeringn/uplift-transit#readme)), building the history it needs to retrain on real data. See it live in [Elevator Watch](https://meyeringn.github.io/uplift-transit/elevator-watch/). Seeking a transit agency partner for maintenance records.
 
 </details>
 

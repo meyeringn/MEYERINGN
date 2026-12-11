@@ -180,6 +180,22 @@ Most climate adaptation frameworks don't break vulnerability down by disability.
 
 </details>
 
+### [Philly Civic Data Commons](https://meyeringn.github.io/philly-civic-data/): The Data Behind the Tools
+
+> *Open Data · CSV · Frictionless Data Package · Daily Sync*
+
+Where can a journalist, researcher, or neighbor download the data behind these tools? The Data Commons publishes six open datasets in one place, so anyone can check the work or build on it: meeting access for Disabled residents (Open Door Index), SEPTA elevator outages, the Climate Burden Index, the DCVI, and the Philly 2050 Scoreboard of City climate goals.
+
+<details>
+<summary>Users, scope, stack and status</summary>
+
+- 🎯 **Primary users:** Journalists, researchers, advocates, and City staff who want the numbers, not just the charts
+- 🗺️ **Scope:** Six datasets, each kept under its source tool's license, with a plain-language data dictionary for every column
+- 📊 **Stack:** Node, no dependencies · Frictionless `datapackage.json` · GitHub Actions
+- 🧪 **Status:** Live ([repo](https://github.com/meyeringn/philly-civic-data)). Every row is checked before it's published, a dataset that suddenly loses rows keeps its old copy, and a daily sync commits only real changes, so the commit history is the version history.
+
+</details>
+
 -----
 
 ## 📣 Impact So Far

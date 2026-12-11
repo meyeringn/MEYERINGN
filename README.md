@@ -24,7 +24,18 @@ My work lives in two tracks:
 
 I completed the **Equitech Futures Civic Tech Institute (CTI) 2026** cohort. Think of me as an engineer who reads the mission statement first and the tech specs second.
 
-**At a glance:** 16 live tools · 2 machine learning models · every tool free, open source, and checked for accessibility every week · built by a Disabled transit rider who also chairs the Philadelphia Mayor's Commission on People with Disabilities.
+**At a glance:** 18 live tools · 2 machine learning models · every tool free, open source, and checked for accessibility every week · built by a Disabled transit rider who also chairs the Philadelphia Mayor's Commission on People with Disabilities.
+
+<!-- numbers:start -->
+### 📊 By the numbers
+
+*Counted automatically every Monday from each tool's published data. Last updated December 11, 2026.*
+
+- **18 live tools**, all free and open source ([portfolio](https://meyeringn.github.io/)) <!-- n:tools -->
+- **33 SEPTA elevator outages** logged since November 30, 2026, **7** out at the last check ([Elevator Watch](https://meyeringn.github.io/uplift-transit/elevator-watch/)) <!-- n:elevators -->
+- **11 public bodies** checked for meeting access: **34 of 96** practice checks documented as met, as of November 25, 2026 ([Open Door Index](https://meyeringn.github.io/open-door-index/)) <!-- n:meetings -->
+- **388 census tracts** scored for climate burden, **135** of them Critical ([Climate Burden Index](https://meyeringn.github.io/climate-burden-index/)) <!-- n:tracts -->
+<!-- numbers:end -->
 
 ## ⭐ Start here
 

@@ -1,0 +1,42 @@
+name: Update the numbers
+
+# Every Monday, after the portfolio's accessibility check has published its report card,
+# recount the "By the numbers" block in README.md from each tool's published data and
+# commit it if any number changed. Tests run on every pull request.
+
+on:
+  schedule:
+    - cron: "23 15 * * 1"   # Mondays, 10:23am Eastern (15:23 UTC)
+  workflow_dispatch:
+  pull_request:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Tests
+        run: node --test tests/*.test.mjs
+      - name: Recount
+        if: github.event_name != 'pull_request'
+        run: node scripts/update-numbers.mjs
+      - name: Commit if anything changed
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if git diff --cached --quiet; then echo "No change."; exit 0; fi
+          git commit -m "Update the numbers: $(date -u +%Y-%m-%d)"
+          git pull --rebase --quiet origin main
+          git push origin HEAD:main
+      - name: Preview (pull requests only)
+        if: github.event_name == 'pull_request'
+        run: node scripts/update-numbers.mjs --dry

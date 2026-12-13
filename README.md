@@ -75,7 +75,7 @@ No-cost, no-framework, no-barrier tools, built with AI assistance and open-sourc
 The goal: make public data legible and actionable for communities, advocates, and organizers who shouldn’t need a dev team to answer basic questions about their own neighborhoods. Each tool is built around one question a Philadelphian actually asks.
 
 <details>
-<summary><b>See all 16 live tools</b>, grouped by who they're for</summary>
+<summary><b>See all 20 live tools</b>, grouped by who they're for</summary>
 
 ### For voters
 | Tool | The question it answers | Launch |
@@ -104,12 +104,14 @@ The goal: make public data legible and actionable for communities, advocates, an
 | 🔍 **What a General Climate Index Misses** | Which tracts drop out of sight when a climate index doesn't count disability? Compares the DCVI with the Climate Burden Index, tract by tract, recalculated from both published datasets. | [Launch →](https://meyeringn.github.io/dcvi/) |
 | 🧰 **Climate Civic Advisor** | Who do I call about heat, flooding, air, trees or power on my block? Hand-checked Philadelphia numbers and programs, in English and Spanish. | [Launch →](https://meyeringn.github.io/climate-civic-advisor/) |
 | 🔌 **VitalGrid** | When the grid fails, who loses life support? Maps Medicare beneficiaries who rely on powered medical equipment, ZIP by ZIP. | [Launch →](https://meyeringn.github.io/vitalgrid/) |
+| 🪧 **Who Fixes This?** | Something's in my way: who fixes it? Pick one of eleven accessibility barriers and get who's responsible, each escalation step with official contacts, filing deadlines and a plain-language letter, in English and Spanish. | [Launch →](https://meyeringn.github.io/who-fixes-this/) |
 
 ### For riders and transit advocates
 | Tool | The question it answers | Launch |
 | --- | --- | --- |
 | 🚌 **Transit Carbon Calculator** | How much carbon does my ride save? Covers 11 Pennsylvania transit agencies, built with Transit 4 All PA. | [Launch →](https://meyeringn.github.io/transit-carbon-calculator/) |
 | 🛗 **Elevator Watch** | Which SEPTA elevators are out right now, and which keep breaking? SEPTA's feed keeps no history; this keeps it, by line, station and repeat failure. | [Launch →](https://meyeringn.github.io/uplift-transit/elevator-watch/) |
+| 🧾 **Follow the Ramp Money** | Are Philadelphia's accessibility promises being kept? Tracks the court-ordered 10,000 curb ramps and every dated SEPTA station promise, with costs, outcomes and a weekly check for changes. | [Launch →](https://meyeringn.github.io/follow-the-ramp-money/) |
 
 </details>
 

@@ -112,6 +112,7 @@ The goal: make public data legible and actionable for communities, advocates, an
 | 🚌 **Transit Carbon Calculator** | How much carbon does my ride save? Covers 11 Pennsylvania transit agencies, built with Transit 4 All PA. | [Launch →](https://meyeringn.github.io/transit-carbon-calculator/) |
 | 🛗 **Elevator Watch** | Which SEPTA elevators are out right now, and which keep breaking? SEPTA's feed keeps no history; this keeps it, by line, station and repeat failure. | [Launch →](https://meyeringn.github.io/uplift-transit/elevator-watch/) |
 | 🧾 **Follow the Ramp Money** | Are Philadelphia's accessibility promises being kept? Tracks the court-ordered 10,000 curb ramps and every dated SEPTA station promise, with costs, outcomes and a weekly check for changes. | [Launch →](https://meyeringn.github.io/follow-the-ramp-money/) |
+| ♿ **Step-Free PA** | Can you tell before you ride? Every Monday, reads the public schedule data of 33 Pennsylvania transit agencies and counts how many stops, trips and stations say whether you can get on with a wheelchair, in English and Spanish. | [Launch →](https://meyeringn.github.io/step-free-PA/) |
 
 </details>
 

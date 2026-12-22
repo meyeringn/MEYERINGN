@@ -24,7 +24,7 @@ My work lives in two tracks:
 
 I completed the **Equitech Futures Civic Tech Institute (CTI) 2026** cohort. Think of me as an engineer who reads the mission statement first and the tech specs second.
 
-**At a glance:** 21 live tools · 2 machine learning models · every tool free, open source, and checked for accessibility every week · built by a Disabled transit rider who also chairs the Philadelphia Mayor's Commission on People with Disabilities.
+**At a glance:** 21 live tools · 1 machine learning model tested on real transit records · every tool free, open source, and checked for accessibility every week · built by a Disabled transit rider who also chairs the Philadelphia Mayor's Commission on People with Disabilities.
 
 <!-- numbers:start -->
 ### 📊 By the numbers
@@ -159,7 +159,7 @@ Think of it as a credit score for mechanical equipment. One number per unit. One
 - 🎯 **Primary users:** Disabled transit riders (and everyone else who can’t use stairs)
 - 🗺️ **Scope:** Designed to scale from MTA NYC to any transit system on earth
 - 📊 **Stack:** XGBoost · SEPTA elevator outage API · MTA Open Data · SHAP Explainability · Precision-Recall Optimization
-- 🧪 **Status:** Prototype pipeline built on synthetic data. Since November 30, 2026, it logs **real SEPTA elevator outages**, about twice a day in practice ([why](https://github.com/meyeringn/uplift-transit#readme)), building the history it needs to retrain on real data. See it live in [Elevator Watch](https://meyeringn.github.io/uplift-transit/elevator-watch/). Seeking a transit agency partner for maintenance records.
+- 🧪 **Status:** Trained and tested on **real MTA records** (New York City subway, 2015 to 2026), where it modestly beats two no-model rules ([results](https://github.com/meyeringn/uplift-transit#readme)). It hasn't been tested on SEPTA yet. Since November 30, 2026, it logs **real SEPTA elevator outages** to build the history that test needs. See it live in [Elevator Watch](https://meyeringn.github.io/uplift-transit/elevator-watch/). Seeking a transit agency partner for maintenance records.
 
 </details>
 

@@ -75,7 +75,7 @@ No-cost, no-framework, no-barrier tools, built with AI assistance and open-sourc
 The goal: make public data legible and actionable for communities, advocates, and organizers who shouldn’t need a dev team to answer basic questions about their own neighborhoods. Each tool is built around one question a Philadelphian actually asks.
 
 <details>
-<summary><b>See all 20 live tools</b>, grouped by who they're for</summary>
+<summary><b>See all 21 live tools</b>, grouped by who they're for</summary>
 
 ### For voters
 | Tool | The question it answers | Launch |

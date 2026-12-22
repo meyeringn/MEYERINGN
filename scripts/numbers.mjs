@@ -53,7 +53,7 @@ export const builders = {
     if (!json || !json.tracts) return null;
     const t = Object.values(json.tracts).filter((x) => x.score != null);
     const critical = t.filter((x) => x.tier === 'Critical').length;
-    return `**${fmt(t.length)} census tracts** scored for climate burden, **${fmt(critical)}** of them Critical ([Climate Burden Index](https://meyeringn.github.io/climate-burden-index/))`;
+    return `**${fmt(t.length)} census tracts** scored for climate burden, **${fmt(critical)}** of them Critical ([Climate Burden Index](https://meyeringn.github.io/dcvi/burden/))`;
   },
   model(json) {
     const t = json?.primary?.test, sp = json?.primary?.split?.test;

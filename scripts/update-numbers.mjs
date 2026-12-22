@@ -10,7 +10,7 @@ const SOURCES = {
   accessibility: ['https://meyeringn.github.io/accessibility/results.json', 'json'],
   elevators: ['https://raw.githubusercontent.com/meyeringn/uplift-transit/main/data/septa-elevator/outages.csv', 'text'],
   meetings: ['https://meyeringn.github.io/open-door-index/data/open-door-index.json', 'json'],
-  tracts: ['https://meyeringn.github.io/climate-burden-index/data/cbi-philadelphia.json', 'json'],
+  tracts: ['https://meyeringn.github.io/dcvi/burden/data/cbi-philadelphia.json', 'json'],
   model: ['https://raw.githubusercontent.com/meyeringn/uplift-transit/main/outputs/mta/metrics.json', 'json'],
 };
 

@@ -75,7 +75,7 @@ No-cost, no-framework, no-barrier tools, built with AI assistance and open-sourc
 The goal: make public data legible and actionable for communities, advocates, and organizers who shouldn’t need a dev team to answer basic questions about their own neighborhoods. Each tool is built around one question a Philadelphian actually asks.
 
 <details>
-<summary><b>See all 21 live tools</b>, grouped by who they're for</summary>
+<summary><b>See all 17 live tools</b>, grouped by who they're for</summary>
 
 ### For voters
 | Tool | The question it answers | Launch |
@@ -83,7 +83,6 @@ The goal: make public data legible and actionable for communities, advocates, an
 | 🗳️ **BallotGap PHL** | Where do I vote, can I get in, and how do I get there? Plain-language polling place accessibility, plus ward-level data for administrators and advocates. | [Launch →](https://meyeringn.github.io/ballotgap-phl/) |
 | 🚏 **Ballot Route PA** | What's my plan to vote, step by step? Six plain questions build a personal route to the ballot for any of Pennsylvania's 67 counties, with every deadline sourced to pa.gov, a calendar download, and Door Check, an Election Day polling-place access report. | [Launch →](https://meyeringn.github.io/ballot-route-PA/) |
 | 🚪 **Open Door Index** | Can every Philadelphian get in the room? A sourced scorecard of meeting access at City Council and ten city boards. | [Launch →](https://meyeringn.github.io/open-door-index/) |
-| 📜 **PlainSpeak** | What does this policy actually say? Reading-level scoring, jargon flags, and a plain-language draft. | [Launch →](https://meyeringn.github.io/plainspeak-policy-explainer/) |
 | 🏛️ **SimPhilly 2000** | What would I fund if I were mayor? A retro city-sim of four budget years, where heat waves, floods and transit squeezes test your choices. | [Launch →](https://meyeringn.github.io/sim-philly-2000/) |
 | 🏟️ **Philly 2050 Scoreboard** | Is Philadelphia keeping its climate promises? Every goal in the City's own plans, sourced and dated, with a pace check and a discussion guide for each. | [Launch →](https://meyeringn.github.io/philly-2050-scoreboard/) |
 
@@ -98,13 +97,10 @@ The goal: make public data legible and actionable for communities, advocates, an
 | --- | --- | --- |
 | 🌊 **FloodRisk Philly** | Is my address in a flood zone, and what should a renter do about it? Includes a Spanish toggle. | [Launch →](https://meyeringn.github.io/floodrisk-philly/) |
 | 🧊 **ClimateRefuge Philly** | Where can I cool down, breathe cleaner air, or charge medical equipment in a climate emergency? | [Launch →](https://meyeringn.github.io/climate-refuge-philly/) |
-| 🌳 **CanopyWatch** | Which neighborhoods are missing shade, and who pays for it in heat? | [Launch →](https://meyeringn.github.io/canopy-watch/) |
 | 🏠 **Philly Climate Story** | What's my block's climate story, and how do I tell City Council? Heat, flood and Census data turned into a rowhouse and a cited letter. | [Launch →](https://meyeringn.github.io/philly-climate-story/) |
-| 📊 **Climate Burden Index** | Which census tracts carry the most climate burden? One open, reproducible score for all 388 Philadelphia tracts with residents, ranked against more than 82,000 U.S. tracts, from CDC/ATSDR EJI 2024 and SVI 2022. | [Launch →](https://meyeringn.github.io/climate-burden-index/) |
-| 🔍 **What a General Climate Index Misses** | Which tracts drop out of sight when a climate index doesn't count disability? Compares the DCVI with the Climate Burden Index, tract by tract, recalculated from both published datasets. | [Launch →](https://meyeringn.github.io/dcvi/) |
-| 🧰 **Climate Civic Advisor** | Who do I call about heat, flooding, air, trees or power on my block? Hand-checked Philadelphia numbers and programs, in English and Spanish. | [Launch →](https://meyeringn.github.io/climate-civic-advisor/) |
+| 🔍 **What a General Climate Index Misses** | Which tracts drop out of sight when a climate index doesn't count disability? Compares the DCVI with the Climate Burden Index, tract by tract, recalculated from both published datasets. Includes a [ZIP code lookup](https://meyeringn.github.io/dcvi/burden/) for the Climate Burden Index. | [Launch →](https://meyeringn.github.io/dcvi/) |
 | 🔌 **VitalGrid** | When the grid fails, who loses life support? Maps Medicare beneficiaries who rely on powered medical equipment, ZIP by ZIP. | [Launch →](https://meyeringn.github.io/vitalgrid/) |
-| 🪧 **Who Fixes This?** | Something's in my way: who fixes it? Pick one of eleven accessibility barriers and get who's responsible, each escalation step with official contacts, filing deadlines and a plain-language letter, in English and Spanish. | [Launch →](https://meyeringn.github.io/who-fixes-this/) |
+| 🪧 **Who Fixes This?** | Something's in my way: who fixes it? Pick one of eleven accessibility barriers and get who's responsible, each escalation step with official contacts, filing deadlines and a plain-language letter, in English and Spanish. Its [climate section](https://meyeringn.github.io/who-fixes-this/climate/) covers heat, flooding, air, trees and power. | [Launch →](https://meyeringn.github.io/who-fixes-this/) |
 
 ### For riders and transit advocates
 | Tool | The question it answers | Launch |
@@ -123,27 +119,7 @@ Every live tool is checked against WCAG 2.2 AA on every change before it goes li
 -----
 
 
-## 🤖 Machine Learning Projects
-
-### [SustAInable](https://github.com/meyeringn/sustainable-heat) — Neighborhood Heat Illness Risk Prediction
-
-> *XGBoost · Supervised Classification · Climate Equity · Public Health*
-
-Assigns every US ZIP code a probability score for elevated heat illness during an approaching extreme heat event — so cities deploy cooling resources **before** hospitalizations pile up, not after.
-
-Death certificates of more than **2,300** people who died in the US in summer 2023 mention excessive heat, a 45-year record ([AP via PBS NewsHour](https://www.pbs.org/newshour/nation/2023-set-a-record-for-u-s-heat-deaths-why-2024-could-be-even-deadlier)). A two-year NPR and Boston University investigation estimates about **9,000** US deaths a year from 2018 to 2025 were affected by heat, about five times the official average ([NPR, August 2026](https://www.npr.org/2026/08/31/nx-s1-5724225/heat-wave-death-toll-tracker)). That gap is a policy failure and a data problem. SustAInable is a proposal to close it.
-
-<details>
-<summary>Users, scope, stack and status</summary>
-
-- 🎯 **Primary users:** Municipal emergency managers, public health departments, community-based organizations
-- 🗺️ **Scope:** National coverage at ZIP code level; deployable 48–72 hours before event peak
-- 📊 **Stack:** XGBoost · CDC PLACES · NOAA HeatRisk · ACS 5-Year Estimates · SMOTE
-- 🧪 **Status:** Design memo complete, exploratory analysis underway; seeking public health and emergency management pilot partners
-
-</details>
-
------
+## 🤖 Machine Learning
 
 ### [UpLift](https://github.com/meyeringn/uplift-transit) — Transit Accessibility Failure Prediction
 

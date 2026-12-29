@@ -24,18 +24,18 @@ My work lives in two tracks:
 
 I completed the **Equitech Futures Civic Tech Institute (CTI) 2026** cohort. Think of me as an engineer who reads the mission statement first and the tech specs second.
 
-**At a glance:** 21 live tools · 1 machine learning model tested on real transit records · every tool free, open source, and checked for accessibility every week · built by a Disabled transit rider who also chairs the Philadelphia Mayor's Commission on People with Disabilities.
+**At a glance:** 18 live tools · 1 machine learning model tested on real transit records · every tool free, open source, and checked for accessibility every week · built by a Disabled transit rider who also chairs the Philadelphia Mayor's Commission on People with Disabilities.
 
 <!-- numbers:start -->
 ### 📊 By the numbers
 
-*Counted automatically every Monday from each tool's published data. Last updated December 21, 2026.*
+*Counted automatically every Monday from each tool's published data. Last updated December 29, 2026.*
 
-- **21 live tools**, all free and open source ([portfolio](https://meyeringn.github.io/)) <!-- n:tools -->
-- **24 of 24** pages passed the latest automated accessibility check (WCAG 2.2 A and AA, phone and desktop), on December 21, 2026 ([report card](https://meyeringn.github.io/accessibility/)) <!-- n:accessibility -->
-- **57 SEPTA elevator outages** logged since November 30, 2026, **12** out at the last check ([Elevator Watch](https://meyeringn.github.io/uplift-transit/elevator-watch/)) <!-- n:elevators -->
+- **18 live tools**, all free and open source ([portfolio](https://meyeringn.github.io/)) <!-- n:tools -->
+- **23 of 23** pages passed the latest automated accessibility check (WCAG 2.2 A and AA, phone and desktop), on December 28, 2026 ([report card](https://meyeringn.github.io/accessibility/)) <!-- n:accessibility -->
+- **65 SEPTA elevator outages** logged since November 30, 2026, **7** out at the last check ([Elevator Watch](https://meyeringn.github.io/uplift-transit/elevator-watch/)) <!-- n:elevators -->
 - **11 public bodies** checked for meeting access: **34 of 96** practice checks documented as met, as of November 25, 2026 ([Open Door Index](https://meyeringn.github.io/open-door-index/)) <!-- n:meetings -->
-- **388 census tracts** scored for climate burden, **135** of them Critical ([Climate Burden Index](https://meyeringn.github.io/climate-burden-index/)) <!-- n:tracts -->
+- **388 census tracts** scored for climate burden, **135** of them Critical ([Climate Burden Index](https://meyeringn.github.io/dcvi/burden/)) <!-- n:tracts -->
 - UpLift tested on **21,415** real MTA elevator and escalator months it never saw: AUC-ROC **0.849**, against 0.820 for the best no-model rule ([UpLift](https://github.com/meyeringn/uplift-transit)) <!-- n:model -->
 <!-- numbers:end -->
 

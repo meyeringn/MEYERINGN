@@ -215,7 +215,7 @@ I don’t just build tools about civic systems. I work inside them.
 |---------------------------|-----------------------------------------------------------|
 |Chairman |Philadelphia Mayor’s Commission on People with Disabilities|
 |VP of Growth & Partnerships|Net Impact Philadelphia |
-|Steering Committee |Transit Forward Philadelphia |
+|Executive Committee |Transit Forward Philadelphia |
 |Board President |Disability Pride Pennsylvania |
 |Trustee |Awesome Foundation — Disability Chapter |
 |Board Member |Keystone Progress Education Fund |

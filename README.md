@@ -75,7 +75,7 @@ No-cost, no-framework, no-barrier tools, built with AI assistance and open-sourc
 The goal: make public data legible and actionable for communities, advocates, and organizers who shouldn’t need a dev team to answer basic questions about their own neighborhoods. Each tool is built around one question a Philadelphian actually asks.
 
 <details>
-<summary><b>See all 18 live tools</b>, grouped by who they're for</summary>
+<summary><b>See all 19 live tools</b>, grouped by who they're for</summary>
 
 ### For voters
 | Tool | The question it answers | Launch |
@@ -84,6 +84,7 @@ The goal: make public data legible and actionable for communities, advocates, an
 | 🚏 **Ballot Route PA** | What's my plan to vote, step by step? Six plain questions build a personal route to the ballot for any of Pennsylvania's 67 counties, with every deadline sourced to pa.gov, a calendar download, and Door Check, an Election Day polling-place access report. | [Launch →](https://meyeringn.github.io/ballot-route-PA/) |
 | 🚪 **Open Door Index** | Can every Philadelphian get in the room? A sourced scorecard of meeting access at City Council and ten city boards. | [Launch →](https://meyeringn.github.io/open-door-index/) |
 | 🎟️ **Still Waiting** | Which Pennsylvania disability bills keep coming back, and how far do they get? Ten proposals filed in at least three sessions since 2015, with every bill and step, Disabled veterans' bills in their own category, and sponsor memos for 2027-28, in English and Spanish. | [Launch →](https://meyeringn.github.io/still-waiting/) |
+| 🗂️ **Disability Docket** | What did Philadelphia City Council do with its disability business? Bills, hearings and statements since 2020, with who filed each one and what happened next, in English and Spanish. | [Launch →](https://meyeringn.github.io/disability-docket/) |
 | 🏛️ **SimPhilly 2000** | What would I fund if I were mayor? A retro city-sim of four budget years, where heat waves, floods and transit squeezes test your choices. | [Launch →](https://meyeringn.github.io/sim-philly-2000/) |
 | 🏟️ **Philly 2050 Scoreboard** | Is Philadelphia keeping its climate promises? Every goal in the City's own plans, sourced and dated, with a pace check and a discussion guide for each. | [Launch →](https://meyeringn.github.io/philly-2050-scoreboard/) |
 
